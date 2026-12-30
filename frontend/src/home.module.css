@@ -1,0 +1,961 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #f7f8fc;
+  color: #28243b;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sidebar {
+  width: 245px;
+  min-width: 245px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 30px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(165deg, #7866d5, #6955bd);
+  color: white;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.brandIcon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: rgba(255,255,255,.2);
+  font-size: 22px;
+}
+
+.menuLabel {
+  margin: 48px 10px 15px;
+  color: #d8d2ff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.navItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 12px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: #eeeaff;
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.navItem:hover {
+  background: rgba(255,255,255,.13);
+  color: white;
+}
+
+.navActive {
+  background: white;
+  color: #6f5bc3;
+  font-weight: 700;
+  box-shadow: 0 5px 16px rgba(47,33,105,.12);
+}
+
+.navActive:hover {
+  background: white;
+  color: #6f5bc3;
+}
+
+.navIcon {
+  width: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.activeDot {
+  margin-left: auto;
+  font-size: 8px;
+}
+
+.sidebarBottom {
+  margin-top: auto;
+}
+
+.sidebarTip {
+  padding: 16px;
+  margin: 32px 0 16px;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 14px;
+  background: rgba(255,255,255,.09);
+}
+
+.sidebarTip span {
+  font-size: 22px;
+}
+
+.sidebarTip p {
+  margin: 8px 0 0;
+  color: #e8e3ff;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.logoutButton {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 11px;
+  background: transparent;
+  color: white;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.logoutButton:hover {
+  background: rgba(255,255,255,.12);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  min-height: 72px;
+  padding: 0 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  border-bottom: 1px solid #efedf6;
+}
+
+.breadcrumb {
+  color: #9892a8;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.breadcrumb span {
+  padding: 0 10px;
+  color: #c8c2d6;
+}
+
+.breadcrumb strong {
+  color: #4a425f;
+  font-weight: 600;
+}
+
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #65c6a0;
+}
+
+.onlineText {
+  color: #817a93;
+  font-size: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  margin-left: 8px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #e8dcff;
+  color: #7052b5;
+  font-weight: 700;
+}
+
+.content {
+  max-width: 1450px;
+  padding: 35px 38px 26px;
+  margin: 0 auto;
+}
+
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 0 28px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #8875d1;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.welcome h1 {
+  margin: 0;
+  color: #302746;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: -1.3px;
+  line-height: 1.2;
+}
+
+.welcome h1 span {
+  color: #9278e3;
+}
+
+.welcomeText {
+  max-width: 540px;
+  margin: 12px 0 0;
+  color: #898397;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.welcomeDecoration {
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  position: relative;
+  border: 1px solid #e5dcff;
+  border-radius: 30px;
+  background: linear-gradient(145deg,#f0eaff,#fff);
+  color: #9073dc;
+  font-size: 38px;
+  transform: rotate(5deg);
+}
+
+.welcomeDecoration span:nth-child(2) {
+  position: absolute;
+  top: 10px;
+  right: 13px;
+  font-size: 17px;
+}
+
+.welcomeDecoration span:nth-child(3) {
+  position: absolute;
+  bottom: 8px;
+  left: 12px;
+  font-size: 15px;
+}
+
+.createPanel {
+  padding: 25px;
+  margin-bottom: 35px;
+  border: 1px solid #eeebf7;
+  border-radius: 19px;
+  background: white;
+  box-shadow: 0 8px 30px rgba(68,52,113,.045);
+}
+
+.createHeading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 21px;
+}
+
+.createIcon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #eee8ff;
+  color: #7a5ac9;
+  font-size: 25px;
+}
+
+.createHeading h2 {
+  margin: 0;
+  color: #39304d;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.createHeading p {
+  margin: 5px 0 0;
+  color: #9992a6;
+  font-size: 12px;
+}
+
+.noteForm {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.input,
+.textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #e9e5f2;
+  border-radius: 11px;
+  outline: none;
+  background: #fcfbff;
+  color: #39304d;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: #aaa3b8;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: #a18ae7;
+  box-shadow: 0 0 0 3px rgba(139,112,218,.12);
+}
+
+.textarea {
+  min-height: 95px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.formFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.formHint {
+  color: #aaa2b7;
+  font-size: 11px;
+}
+
+.primaryButton {
+  padding: 12px 19px;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg,#9279e0,#7156c5);
+  color: white;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 13px rgba(113,86,197,.2);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(113,86,197,.27);
+}
+
+.primaryButton:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.message {
+  padding: 12px 15px;
+  margin: -17px 0 24px;
+  border: 1px solid #e7ddff;
+  border-radius: 10px;
+  background: #f3eeff;
+  color: #6f54b9;
+  font-size: 12px;
+}
+
+.notesSection {
+  min-width: 0;
+}
+
+.notesHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.notesHeading .eyebrow {
+  margin-bottom: 7px;
+}
+
+.notesHeading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #342a48;
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -.6px;
+}
+
+.notesHeading h2 span {
+  display: inline-grid;
+  min-width: 25px;
+  height: 25px;
+  padding: 0 5px;
+  box-sizing: border-box;
+  place-items: center;
+  border-radius: 8px;
+  background: #eee8ff;
+  color: #7758c5;
+  font-size: 11px;
+}
+
+.collectionLabel {
+  padding-bottom: 3px;
+  color: #a49bb4;
+  font-size: 11px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 21px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #8f879e;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tab:hover {
+  background: #f0ebfb;
+  color: #7054bd;
+}
+
+.tabActive {
+  background: #7962ca;
+  color: white;
+  box-shadow: 0 4px 11px rgba(121,98,202,.18);
+}
+
+.tabActive:hover {
+  background: #7962ca;
+  color: white;
+}
+
+.tabCount {
+  display: inline-grid;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  place-items: center;
+  border-radius: 6px;
+  background: rgba(255,255,255,.22);
+  font-size: 10px;
+}
+
+.searchBox {
+  min-width: 190px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid #ebe7f3;
+  border-radius: 10px;
+  background: white;
+  color: #9289a4;
+}
+
+.searchBox > span:first-child {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.searchBox input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #39304d;
+  font: inherit;
+  font-size: 11px;
+}
+
+.searchBox input::placeholder {
+  color: #aaa3b8;
+}
+
+.searchShortcut {
+  flex-shrink: 0;
+  color: #b6aec4;
+  font-size: 9px;
+}
+
+.notesGrid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 17px;
+}
+
+.noteCard {
+  min-width: 0;
+  min-height: 190px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 19px;
+  border: 1px solid #efecf6;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 17px rgba(65,48,109,.035);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.noteCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 27px rgba(65,48,109,.09);
+}
+
+.noteTone0 { border-top: 3px solid #b5a3f3; }
+.noteTone1 { border-top: 3px solid #a8d9e8; }
+.noteTone2 { border-top: 3px solid #f1c5a0; }
+.noteTone3 { border-top: 3px solid #b5dfc7; }
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.noteBadge {
+  max-width: 80%;
+  padding: 6px 9px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #f1ecff;
+  color: #7d63c7;
+  font-size: 10px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Center welcome section content */
+.welcome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.welcome > div:first-child {
+  width: 100%;
+  text-align: center;
+}
+
+.welcome h1 {
+  text-align: center;
+  width: 100%;
+}
+
+.welcomeText {
+  text-align: center;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.eyebrow {
+  text-align: center;
+}
+
+/* Center breadcrumb */
+.breadcrumb {
+  justify-content: center;
+  text-align: center;
+}
+
+/* Center section headings */
+.notesHeading {
+  justify-content: center;
+  text-align: center;
+}
+
+.notesHeading > div {
+  width: 100%;
+  text-align: center;
+}
+
+/* Center create panel heading */
+.createHeading {
+  justify-content: center;
+}
+
+.createHeading > div:last-child {
+  text-align: center;
+}
+
+.cardMenu {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1px solid #eee9f6;
+  border-radius: 8px;
+  background: white;
+  color: #968aa9;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cardMenu:hover {
+  border-color: #efc9d8;
+  background: #fff2f6;
+  color: #bb4f77;
+}
+
+.noteTitle {
+  margin: 0 0 9px;
+  color: #3e3453;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.noteContent {
+  margin: 0 0 20px;
+  color: #898195;
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-top: 13px;
+  margin-top: auto;
+  border-top: 1px solid #f1eef6;
+  color: #a39bad;
+  font-size: 10px;
+}
+
+.cardDot {
+  color: #a28ae4;
+}
+
+.deleteLink {
+  padding: 4px 0 4px 8px;
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: #b66a89;
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.deleteLink:hover {
+  color: #8c3155;
+  text-decoration: underline;
+}
+
+.empty {
+  padding: 52px 20px;
+  border: 1px dashed #d9d0ee;
+  border-radius: 16px;
+  background: rgba(255,255,255,.75);
+  text-align: center;
+}
+
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 14px;
+  border-radius: 17px;
+  background: #eee8ff;
+  color: #866bce;
+  font-size: 28px;
+}
+
+.empty h3 {
+  margin: 0 0 8px;
+  color: #514365;
+  font-size: 16px;
+}
+
+.empty p {
+  margin: 0;
+  color: #a29aac;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.footerText {
+  margin: 28px 0 0;
+  color: #aaa2b6;
+  font-size: 10px;
+  text-align: center;
+}
+
+.footerText span {
+  color: #967bdf;
+}
+
+@media (min-width: 1500px) {
+  .notesGrid {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+}
+
+@media (max-width: 1100px) {
+  .sidebar {
+    width: 205px;
+    min-width: 205px;
+  }
+
+  .content {
+    padding: 28px 24px;
+  }
+
+  .topbar {
+    padding: 0 24px;
+  }
+
+  .notesGrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .searchBox {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .menuLabel,
+  .sidebarBottom {
+    display: none;
+  }
+
+  .navigation {
+    flex-direction: row;
+    gap: 5px;
+    margin-top: 17px;
+    overflow-x: auto;
+  }
+
+  .navItem {
+    width: auto;
+    flex-shrink: 0;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .navIcon {
+    width: auto;
+    font-size: 15px;
+  }
+
+  .activeDot {
+    display: none;
+  }
+
+  .topbar {
+    min-height: 58px;
+    padding: 0 16px;
+  }
+
+  .onlineText {
+    display: none;
+  }
+
+  .content {
+    padding: 24px 16px;
+  }
+
+  .welcome {
+    padding-top: 0;
+  }
+
+  .welcomeDecoration {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+    font-size: 27px;
+  }
+
+  .welcome h1 {
+    font-size: 26px;
+  }
+
+  .welcomeText {
+    font-size: 12px;
+  }
+
+  .createPanel {
+    padding: 18px;
+    margin-bottom: 28px;
+  }
+
+  .notesHeading h2 {
+    font-size: 22px;
+  }
+
+  .collectionLabel {
+    display: none;
+  }
+
+  .notesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .noteCard {
+    min-height: 160px;
+  }
+
+  .tabs {
+    gap: 3px;
+  }
+
+  .tab {
+    padding: 9px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 380px) {
+  .welcomeDecoration {
+    display: none;
+  }
+
+  .breadcrumb {
+    font-size: 10px;
+  }
+
+  .formFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primaryButton {
+    width: 100%;
+  }
+}
+/* Center page headings */
+.welcome {
+  text-align: center;
+  justify-content: center;
+}
+
+.welcome > div:first-child {
+  width: 100%;
+}
+
+.welcomeDecoration {
+  display: none;
+}
+
+/* Center section headings */
+.notesSection > h2,
+.notesHeading {
+  text-align: center;
+  justify-content: center;
+}
+
+.notesHeading > div {
+  width: 100%;
+  text-align: center;
+}
+
+/* Center create panel headings */
+.createHeading {
+  justify-content: center;
+}
+
+.createHeading > div:last-child {
+  text-align: center;
+}

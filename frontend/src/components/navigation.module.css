@@ -1,0 +1,69 @@
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px 5%;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 5px 20px rgba(31, 41, 55, 0.07);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  color: #211746;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #211746;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.listItem:hover {
+  background: #f3f0ff;
+  color: #5b21b6;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .listItem {
+    padding: 10px 12px;
+  }
+}

@@ -1,0 +1,227 @@
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 10% 10%, rgba(172, 205, 165, 0.45), transparent 40%),
+    radial-gradient(ellipse at 90% 90%, rgba(202, 225, 190, 0.6), transparent 42%),
+    linear-gradient(135deg, #f8f5e9 0%, #e9f0df 50%, #f5f3e8 100%);
+  font-family: "Segoe UI", Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before,
+.page::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(109, 157, 105, 0.18), rgba(190, 215, 163, 0.08));
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.page::before {
+  top: -100px;
+  left: -80px;
+}
+
+.page::after {
+  bottom: -120px;
+  right: -70px;
+}
+
+.loginCard {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 430px;
+  padding: 38px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 248, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 24px 65px rgba(63, 94, 57, 0.13);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.logo {
+  margin-bottom: 28px;
+  color: #376b43;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  text-align: center;
+}
+
+.loginCard h1 {
+  margin: 0 0 10px;
+  color: #263b2b;
+  font-size: 29px;
+  font-weight: 750;
+  text-align: center;
+  letter-spacing: -0.7px;
+}
+
+.subtitle {
+  margin: 0 0 30px;
+  color: #718071;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.formGroup {
+  margin-bottom: 21px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 9px;
+  color: #405442;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid #d9e3d2;
+  border-radius: 12px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.72);
+  color: #263b2b;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.formGroup input::placeholder {
+  color: #9aa899;
+}
+
+.formGroup input:focus {
+  border-color: #6b9b69;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(107, 155, 105, 0.13);
+}
+
+.passwordBox {
+  position: relative;
+}
+
+.passwordBox input {
+  padding-right: 62px;
+}
+
+.showButton {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  padding: 5px;
+  border: none;
+  background: transparent;
+  color: #477b4b;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.showButton:hover {
+  color: #2d5934;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #637263;
+}
+
+.remember input {
+  accent-color: #4f8051;
+}
+
+.options a,
+.signup a {
+  color: #397247;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.options a:hover,
+.signup a:hover {
+  color: #285833;
+  text-decoration: underline;
+}
+
+.loginButton {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  background: linear-gradient(120deg, #568b58, #36734b);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(62, 112, 66, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.loginButton:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 11px 23px rgba(62, 112, 66, 0.27);
+}
+
+.loginButton:active {
+  transform: translateY(0);
+}
+
+.signup {
+  margin: 25px 0 0;
+  color: #788476;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 18px;
+  }
+
+  .loginCard {
+    padding: 30px 22px;
+    border-radius: 20px;
+  }
+
+  .loginCard h1 {
+    font-size: 25px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+}
