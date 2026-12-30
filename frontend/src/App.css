@@ -1,0 +1,60 @@
+
+.app {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #6c3ce9;
+  font-size: 40px;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  height: 150px;
+  box-sizing: border-box;
+  padding: 15px;
+  margin: 25px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #6c3ce9;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.notes {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.note {
+  background: #f1edff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  padding: 0;
+}
